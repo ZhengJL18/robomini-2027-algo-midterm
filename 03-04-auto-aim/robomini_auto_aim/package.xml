@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>robomini_auto_aim</name>
+  <version>1.0.0</version>
+  <description>ROBOMINI 2027 机甲杯算法考核第3/4项：能量机关灯效识别、PnP位姿解算、转角解算与四阶段全自动击打自瞄包</description>
+  <maintainer email="team@robomini.local">ROBOMINI Team</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>robomini_interfaces</exec_depend>
+  <exec_depend>robomini_sim</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
