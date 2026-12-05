@@ -2,6 +2,9 @@
 
 本仓库汇总了算法方向四项中期考核的全部源代码、测试验证套件、容器化复现脚本与技术文档。
 
+- **GitHub 公开仓库**：https://github.com/sujiawei044-create/robomini-2027-midterm
+- **官方仿真基线**：https://github.com/tianze-dev/robomini_sim
+
 ## 一、四项考核对应清单（满分 70 分）
 
 | 考核项 | 官方题目 | 分值 | 代码目录 | 展示视频 |
