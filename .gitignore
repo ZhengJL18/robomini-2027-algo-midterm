@@ -1,0 +1,15 @@
+# 编译产物与临时文件
+build/
+install/
+log/
+*.exe
+*.o
+*.so
+*.a
+__pycache__/
+*.py[cod]
+.pytest_cache/
+mask.png
+single_result.png
+.DS_Store
+Thumbs.db
